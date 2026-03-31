@@ -1,7 +1,6 @@
 CMakeFiles/
 CMakeCache.txt
 cmake_install.cmake
-Makefile
 code
 compiler
 *.o
